@@ -1,8 +1,8 @@
 # Handoff: Rakazo member-access release checkpoint
 
-## Stop here
+## Retry authorization
 
-The user asked to find a good place to stop. Keep production on the previous release. Do not rerun deployment, reapply the controller migration or merge the pending fix until the user resumes work.
+The user resumed this work on 7 December 2026. Complete the corrective rollout and private backup refresh using the sequence below. The production-state and validation sections record the earlier rollback checkpoint; check the latest deployment result before treating that snapshot as current. Do not run a second deployment while one is active.
 
 Local branch: `codex/rakazo-sso-rollout`. Main contains merged [PR #78](https://github.com/RithvikRS/Portfolio-website/pull/78), commit `2834ad3125dfcef74d506e77133d65d9b656c11a`, but that release rolled back. Git main and the running release intentionally differ at this checkpoint.
 
